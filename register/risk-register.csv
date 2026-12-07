@@ -1,0 +1,7 @@
+risk_id,scenario,risk_origin,feared_event,business_value,supporting_assets,severity,likelihood_now,score_now,level_now,controls_now,treatment_option,measures,annex_a,owner,severity_target,likelihood_target,score_target,level_target,decision
+R1,SS1/OS1 Ransomware through phishing,P1 Ransomware affiliate,ER1;ER2,VM1;VM2,BS1;BS7;BS8;BS10,G4,V3,12,Critical,Phishing triage; Defender; D1; D3,Reduce,T1;T2;T3;T4;T9;T13,8.13;8.7;5.25;8.16;6.3;6.8;8.15;5.23,Managing partner,G3,V2,6,Medium,Accepted
+R2,SS2/OS2 Ransomware through IT contractor,P1 Ransomware affiliate,ER2,VM1;VM2,BS1;BS2;BS9;BS10,G4,V2,8,High,RDP allowed from one IP,Reduce,T1;T2;T5;T6,8.13;8.7;8.5;5.17;8.2;5.19;5.20,Managing partner,G3,V1,3,Low,Accepted
+R3,SS3/OS3 Payment fraud via hijacked mailbox,P2 Payment fraud group,ER3,VM2,BS7;BS10,G3,V3,9,High,Phishing triage,Reduce,T7;T8;T9,5.14;8.15;8.16;6.3;6.8,Office manager,G3,V1,3,Low,Accepted
+R4,SS4/OS4 Client portal exploited,P3 Access broker,ER1;ER5,VM1;VM3,BS3;BS4,G4,V3,12,Critical,Suricata SIDs 9000010/11/30/40 (IDS only),Reduce,T3;T10;T11,5.25;8.16;8.8;8.29;8.20;8.7,IT contractor,G4,V1,4,Medium,Accepted; review in 1 year
+R5,SS5/OS5 SSH brute force on lin01,P3 Access broker,ER1;ER2,VM1;VM3,BS2,G4,V2,8,High,D2 + runbook,Reduce,T3;T12,5.25;8.16;8.5,IT contractor,G4,V1,4,Medium,Accepted
+R6,SS6/OS6 Ex-employee keeps access,P4 Departing employee,ER1,VM1,BS6;BS10,G3,V1,3,Low,midPoint JML deprovisioning; access certification,Retain,T14,5.18,Office manager,G3,V1,3,Low,Retained
