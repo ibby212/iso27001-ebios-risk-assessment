@@ -19,6 +19,35 @@ My other projects show I can **detect** attacks. This one asks the question a co
 5. Went through all 93 ISO controls and marked each one implemented, partial, planned, not implemented or excluded, with a link to the evidence (**SoA**).
 6. Turned the gaps into a three-phase fix plan (**remediation plan**).
 
+## Results
+
+| | |
+| --- | --- |
+| Risk scenarios assessed | 6, from 4 types of attacker |
+| Critical risks today | 2: ransomware through phishing, client portal hacked |
+| After the fixes | None above Medium |
+| ISO controls reviewed | 93: 87 apply, 6 excluded with a reason |
+| In place with evidence | 9 fully, 25 partly |
+| Fixes planned | 14, three of them free and doable in a month |
+
+## What I found
+
+- **Detecting an attack is not the same as being safe from it.** My detections caught 6 out of 6 test attacks, but a 15-person firm has nobody reading alerts at 2 a.m. Ransomware stays Critical until someone is on call and a backup has actually been restored.
+- **The firm's clients are as risky as its IT contractor.** Small-business clients with weak security upload files straight into the firm's portal. In the EBIOS supplier scoring they rated 3.0, above the contractor who has admin access (2.67).
+- **Writing this up found a hole in one of my own detections.** Rule D1 ignores any command containing `\lab\`, so an attacker who runs a script from a folder with that name gets past it.
+- **Payment fraud is the cheapest risk to fix.** Calling back a known phone number before changing anyone's bank details takes it from High to Low at no cost.
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| [risk-register.csv](register/risk-register.csv) | The 6 risks, scored before and after fixes |
+| [statement-of-applicability.md](iso27001/statement-of-applicability.md) | All 93 ISO controls with status and evidence (also as [CSV](iso27001/soa.csv)) |
+| [remediation-plan.md](gaps/remediation-plan.md) | What to fix first, in three phases |
+| [ebios/](ebios/) | The five EBIOS workshops: how I got to the register |
+| [glossary.md](docs/glossary.md) | Every term defined, with an example |
+| [resume-fr.md](docs/resume-fr.md) | Summary in French |
+
 ## How this connects to my other projects
 
 Each of my labs answers a technical question. This project uses them as the firm's IT and treats their outputs as audit evidence:
