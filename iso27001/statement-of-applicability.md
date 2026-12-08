@@ -109,7 +109,7 @@ The firm has no ISMS yet, so most organisational and people controls are **not i
 | 8.13 | Information backup | Yes | R1, R2 (ER2) | Planned |  | T1. No restore has been tested, so not claimed |
 | 8.14 | Redundancy of information processing facilities | Yes | ER2 | Not implemented |  | Single AWS region: risk retained |
 | 8.15 | Logging | Yes | R1–R5 | **Implemented** | Sysmon + Windows Security via Universal Forwarder, Linux auth.log: [inputs.conf](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/config/win01-inputs.conf); Suricata eve.json | T8 mail logs, T13 CloudTrail |
-| 8.16 | Monitoring activities | Yes | R1, R4, R5 | **Implemented** | D1–D3 alerts, 6/6 attack runs detected, 0 baseline FPs: [scoring.md](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md); Suricata SIDs 9000010–40 | T3, T4 (D1 path exclusion) |
+| 8.16 | Monitoring activities | Yes | R1, R4, R5 | **Implemented** | D1–D3 alerts, 6/6 attack runs detected, 0 baseline FPs: [scoring.md](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md); Suricata SIDs 9000010–40 | T3 (T4 D1 path exclusion fixed 2026-12-08) |
 | 8.17 | Clock synchronization | Yes | Timelines depend on it | Not implemented |  | Not evidenced in any repo |
 | 8.18 | Use of privileged utility programs | Yes | R2 | Not implemented |  |  |
 | 8.19 | Installation of software on operational systems | Yes | R1 | Not implemented |  |  |

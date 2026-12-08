@@ -31,7 +31,7 @@ Each measure names the Annex A control it implements. That is the link to the [S
 | T1 | Daily backups to immutable storage, with a restore test every quarter (checked with a SHA-256 comparison) | R1, R2 | 8.13 | IT contractor | 3 months | Low |
 | T2 | EDR on servers and laptops | R1, R2 | 8.7 | IT contractor | 3 months | Medium |
 | T3 | Send critical alerts to a phone, plus an on-call rota or an MSSP for out-of-hours cover | R1, R4, R5 | 5.25, 8.16 | Managing partner | 3 months | Medium |
-| T4 | Replace D1's path exclusion with a check on script signature or hash | R1 | 8.16 | Security analyst | 1 month | None |
+| T4 | Replace D1's path exclusion with an allowlist of one exact script, which still alerts on encoded, download or hidden options. Done 2026-12-08 | R1 | 8.16 | Security analyst | 1 month | None |
 | T5 | MFA and named accounts for all remote admin, including the contractor | R2 | 8.5, 5.17, 8.2 | IT contractor | 3 months | Low |
 | T6 | Security clause in the contractor's contract: MFA, incident notice within 24 h, right to audit | R2 | 5.19, 5.20 | Managing partner | 6 months | None |
 | T7 | Bank-detail changes confirmed by calling a number already on file, never one given in the email | R3 | 5.14 | Office manager | 1 month | None |

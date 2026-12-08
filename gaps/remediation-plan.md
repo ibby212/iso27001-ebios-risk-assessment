@@ -8,7 +8,7 @@ Source: the [SoA](../iso27001/statement-of-applicability.md) has 87 applicable c
 | --- | --- | --- | --- |
 | T7 Call-back check before any bank-detail change | 5.14 | R3 High to Low | Office manager |
 | T12 SSH key-only on `lin01` | 8.5 (part) | R5 High to Medium | IT contractor |
-| T4 Replace D1's `\lab\` path exclusion with a signer or hash check | 8.16 (part) | R1 | Security analyst |
+| T4 Replace D1's `\lab\` path exclusion with an exact-script allowlist. **Done 2026-12-08**, Splunk re-run pending | 8.16 (part) | R1 | Security analyst |
 | Write a one-page security policy, signed by the managing partner | 5.1, 5.4 | All | Managing partner |
 | Contact list for incidents: CNIL (72 h breach notice), CERT-FR, police, AWS support | 5.5 | ER1 | Office manager |
 | GDPR processing register for payroll data | 5.34 | ER1 | Office manager |
@@ -46,6 +46,6 @@ Some of these treatments match modules already planned for the Glasshouse lab. B
 | --- | --- | --- |
 | T13 | AWS CloudTrail module (planned) | 8.15, 5.23 |
 | T1 | Veeam backup and ransomware recovery drill (planned) | 8.13 |
-| T4 | Fix D1's exclusion, re-run `validate_detections.py` | 8.16 |
+| T4 | Fix D1's exclusion ([done](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md#d1-tuning-before-and-after)), re-run `validate_detections.py` (pending) | 8.16 |
 | T12 | Key-only SSH on `lin01`, then show hydra failing | 8.5 |
 | T3 | Add an email alert action to D1–D3 | 5.25 |

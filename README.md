@@ -34,7 +34,7 @@ My other projects show I can **detect** attacks. This one asks the question a co
 
 - **Detecting an attack is not the same as being safe from it.** My detections caught 6 out of 6 test attacks, but a 15-person firm has nobody reading alerts at 2 a.m. Ransomware stays Critical until someone is on call and a backup has actually been restored.
 - **The firm's clients are as risky as its IT contractor.** Small-business clients with weak security upload files straight into the firm's portal. In the EBIOS supplier scoring they rated 3.0, above the contractor who has admin access (2.67).
-- **Writing this up found a hole in one of my own detections.** Rule D1 ignores any command containing `\lab\`, so an attacker who runs a script from a folder with that name gets past it.
+- **Writing this up found a hole in one of my own detections.** Rule D1 ignored any command containing `\lab\`, so an attacker who ran a script from a folder with that name got past it. I've since fixed it: the rule now allowlists one exact script and still alerts if that command line is encoded or hidden ([before and after](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md#d1-tuning-before-and-after)).
 - **Payment fraud is the cheapest risk to fix.** Calling back a known phone number before changing anyone's bank details takes it from High to Low at no cost.
 
 ## Files

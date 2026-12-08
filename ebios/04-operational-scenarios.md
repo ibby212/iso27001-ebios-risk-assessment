@@ -22,7 +22,7 @@ A rule I applied throughout: **a detection lowers likelihood only if someone act
 
 **Likelihood:** V4 with no controls, **V3 today**. D1 and D3 do catch the execution steps (6/6 test runs detected, 0 baseline false positives: [scoring.md](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md)). It stays at V3 because nobody watches the alerts out of hours and there is no backup to fall back on.
 
-**Weakness found while writing this:** D1 excludes any command line containing `\lab\` to silence the firm's own admin scripts. An attacker who drops a script into a folder with `\lab\` in its path bypasses D1. That is a path-based allowlist, and it needs replacing with a signer or hash check.
+**Weakness found while writing this:** D1 excluded any command line containing `\lab\` to silence the firm's own admin scripts. An attacker who dropped a script into a folder with `\lab\` in its path bypassed it. That is a path-based allowlist. Fixed 2026-12-08 (treatment T4): D1 now allowlists only `C:\lab\install_win_endpoint.ps1` run with `-File`, and still alerts if that command line has an encoding, download or hidden-window option ([before and after](https://github.com/ibby212/cloud-splunk-detection-lab/blob/main/notes/scoring.md#d1-tuning-before-and-after)).
 
 ## OS2 (from SS2): ransomware through the IT contractor
 

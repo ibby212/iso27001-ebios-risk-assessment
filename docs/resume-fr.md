@@ -15,5 +15,5 @@ Ce projet applique la méthode **EBIOS Risk Manager** de l'ANSSI et produit une 
 
 - **Détecter ne suffit pas.** Mes détections ont repéré 6 attaques de test sur 6, mais personne ne surveille les alertes la nuit dans un cabinet de 15 personnes. Le risque rançongiciel reste critique sans astreinte et sans sauvegarde restaurée et testée.
 - **Les clients sont aussi dangereux que le prestataire informatique.** Ils déposent des fichiers directement sur le portail et leur maturité cyber est faible.
-- **L'analyse a révélé une faiblesse dans ma propre règle D1**, qui exclut tout chemin contenant `\lab\`.
+- **L'analyse a révélé une faiblesse dans ma propre règle D1**, qui excluait tout chemin contenant `\lab\`. Corrigé depuis : la règle n'autorise plus qu'un seul script précis, et alerte quand même si sa ligne de commande est encodée ou masquée.
 - **La fraude au virement est la moins chère à corriger** : un rappel téléphonique sur un numéro connu avant tout changement de RIB.
